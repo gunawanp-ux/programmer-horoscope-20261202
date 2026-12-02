@@ -8,7 +8,7 @@ import os
 
 ENTRY = (
     "Scorpio: Mercury enters your code review this week — every comment you left "
-    "as a joke will return as a ticket assigned to you."
+    "as a joke returns as a ticket assigned to you, due Friday."
 )
 MAX_CHARS = 159
 
